@@ -46,7 +46,7 @@ jobs:
     - name: Download build
       uses: actions/download-artifact@v8.0.2
       with:
-        name: build
+        name: Hasher.exe
     - name: Create release
       uses: softprops/action-gh-release@v3.0.5
       with:
