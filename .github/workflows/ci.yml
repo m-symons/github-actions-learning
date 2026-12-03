@@ -23,7 +23,7 @@ jobs:
       - name: Build
         run: dotnet build --configuration Release --no-restore
       - name: Test
-        run: dotnet test
+        run: dotnet test --logger trx
       - name: Test Report
         uses: dorny/test-reporter@v3.2.0
         if: ${{ !cancelled() }}
