@@ -12,7 +12,7 @@ namespace Hasher
         public string GenerateMD5(string input)
         {
             if (input is null)
-                throw new ArgumentNullException("input");
+                throw new ArgumentException("input");
             var bytes = Encoding.UTF8.GetBytes(input);
             var hash = MD5.HashData(bytes);
             var hashString = Convert.ToHexString(hash).ToLower();
