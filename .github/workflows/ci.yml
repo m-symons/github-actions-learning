@@ -25,7 +25,7 @@ jobs:
       - name: Test
         run: dotnet test
       - name: Test Report
-        uses: dorny/test-reporter@v3
+        uses: dorny/test-reporter@v3.2.0
         if: ${{ !cancelled() }}
         with:
           name: XUnit Tests
