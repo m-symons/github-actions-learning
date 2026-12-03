@@ -27,7 +27,9 @@ jobs:
     - name: Install dependencies
       run: dotnet restore --locked-mode # lock dependency versions
     - name: Publish
-      run: dotnet publish -r win-x64 -p:PublishSingleFile=true -p:UseAppHost=true -p:Version="${GITHUB_REF_NAME#v}"
+      run: |
+        VERSION=${GITHUB_REF_NAME#v};
+        dotnet publish -r win-x64 -p:PublishSingleFile=true -p:UseAppHost=true -p:Version="$VERSION";
     - name: Upload Build
       uses: actions/upload-artifact@v7.0.2
       with:
