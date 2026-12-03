@@ -1,9 +1,9 @@
 name: release
 run-name: Release a build
-on:
-  push:
-    tags:
-      - v*.*.*
+on: workflow_dispatch
+#  push:
+#    tags:
+#      - v*.*.*
 permissions: # token should only read repo
   contents: read
 concurrency: # only run one runner at a time for each branch
