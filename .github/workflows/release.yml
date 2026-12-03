@@ -34,7 +34,7 @@ jobs:
       uses: actions/upload-artifact@v7.0.2
       with:
         name: Hasher.exe
-        path: 'Hasher\bin\Release\net9.0\win-x64\publish\Hasher.exe'
+        path: ${{ github.workspace }}/Hasher/bin/Release/net9.0/win-x64/publish/Hasher.exe
         retention-days: 7
         archive: false
   publish:
