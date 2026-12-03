@@ -17,6 +17,7 @@ jobs:
         with:
           global-json-file: global.json
           cache: true
+          cache-dependency-path: '**/packages.lock.json'
       - name: Install dependencies
         run: dotnet restore --locked-mode # lock dependency versions
       - name: Build
