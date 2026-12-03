@@ -4,7 +4,7 @@ on: [push, pull_request, workflow_dispatch, workflow_call]
 permissions: # token should only read repo
   contents: read
 concurrency: # only run one runner at a time for each branch
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ci-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   run-tests:

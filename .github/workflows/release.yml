@@ -7,7 +7,7 @@ on: workflow_dispatch
 permissions: # token should only read repo
   contents: read
 concurrency: # only run one runner at a time for each branch
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: release-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   ci:
