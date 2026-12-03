@@ -1,0 +1,27 @@
+name: ci
+run-name: Running tests on push
+on: [push, pull_request, workflow_dispatch, workflow_call]
+permissions: # token should only read repo
+  contents: read
+concurrency: # only run one runner at a time for each branch
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  run-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout
+      - name: Install .NET
+        uses: actions/setup-dotnet
+        with:
+          global-json-file: global.json
+          cache: true
+      - name: Install dependencies
+        run: dotnet restore --locked-mode # lock dependency versions
+      - name: Build
+        run: dotnet build --configuration Release --no-restore
+      - name: Test
+        run: dotnet test
+      - name: Export Action Summary
+        run: 

@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hasher", "Hasher\Hasher.csproj", "{C94157AE-CC21-4CA5-8C99-46490844CF30}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hasher.Tests", "Hasher.Tests\Hasher.Tests.csproj", "{36224F00-1416-40F5-B727-A6AC47E553A1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		global.json = global.json
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C94157AE-CC21-4CA5-8C99-46490844CF30}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C94157AE-CC21-4CA5-8C99-46490844CF30}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C94157AE-CC21-4CA5-8C99-46490844CF30}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C94157AE-CC21-4CA5-8C99-46490844CF30}.Release|Any CPU.Build.0 = Release|Any CPU
+		{36224F00-1416-40F5-B727-A6AC47E553A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36224F00-1416-40F5-B727-A6AC47E553A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36224F00-1416-40F5-B727-A6AC47E553A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36224F00-1416-40F5-B727-A6AC47E553A1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9087DDD5-9826-40C7-A88D-A6C7110BEFC0}
+	EndGlobalSection
+EndGlobal
