@@ -24,6 +24,13 @@ jobs:
         run: dotnet build --configuration Release --no-restore
       - name: Test
         run: dotnet test --logger trx
+      - name: Upload Test Results
+        uses: actions/upload-artifact@v7.0.2
+        if: ${{ !cancelled() }}
+        with:
+          name: test-results
+          path: '**/TestResults/*.trx'
+          retention-days: 7
       - name: Test Report
         uses: dorny/test-reporter@v3.2.0
         if: ${{ !cancelled() }}
