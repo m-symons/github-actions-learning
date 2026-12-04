@@ -32,7 +32,7 @@ jobs:
     - name: Publish
       run: |
         VERSION=${GITHUB_REF_NAME#v};
-        dotnet publish -r ${{ context.rid }} -p:PublishSingleFile=true -p:UseAppHost=true -p:Version="$VERSION";
+        dotnet publish -r ${{ matrix.rid }} -p:PublishSingleFile=true -p:UseAppHost=true -p:Version="$VERSION";
     - name: Upload Build
       uses: actions/upload-artifact@v7.0.2
       with:
