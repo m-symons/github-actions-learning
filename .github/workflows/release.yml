@@ -51,4 +51,5 @@ jobs:
       uses: softprops/action-gh-release@v3.0.5
       with:
         files: Hasher.exe
+        tag_name: v0.0.1
         generate_release_notes: true
