@@ -41,6 +41,8 @@ jobs:
     needs: build
     permissions: # need write permissions to create release
       contents: write
+    environment:
+      name: release
     runs-on: ubuntu-latest
     steps:
     - name: Download build
