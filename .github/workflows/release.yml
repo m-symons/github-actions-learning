@@ -39,6 +39,7 @@ jobs:
         archive: false
   publish:
     needs: build
+    if: vars.RELEASES_ENABLED == 'true'
     permissions: # need write permissions to create release
       contents: write
     environment:
