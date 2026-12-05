@@ -1,6 +1,11 @@
 name: ci
 run-name: Running tests on push
-on: [push, pull_request, workflow_dispatch, workflow_call]
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  workflow_call:
 permissions: # token should only read repo
   contents: read
 concurrency: # only run one runner at a time for each branch
