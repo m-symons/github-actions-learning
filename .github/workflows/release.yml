@@ -38,8 +38,8 @@ jobs:
       with:
         name: ${{ matrix.rid }}-build
         path: |
-          ${{ github.workspace }}/Hasher/bin/Release/net9.0/win-x64/publish/Hasher.exe
-          ${{ github.workspace }}/Hasher/bin/Release/net9.0/linux-x64/publish/Hasher
+          ${{ github.workspace }}/Hasher/bin/Release/net9.0/${{ matrix.rid }}/publish/Hasher.exe
+          ${{ github.workspace }}/Hasher/bin/Release/net9.0/${{ matrix.rid }}/publish/Hasher
         retention-days: 7
   publish:
     needs: build
